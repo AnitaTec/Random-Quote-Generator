@@ -1,0 +1,56 @@
+.container {
+  margin: 50px auto;
+  padding: 20px;
+
+  width: 700px;
+  height: 450px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: background 0.8s ease;
+}
+
+.title {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.text {
+  font-size: 38px;
+  font-style: italic;
+  margin: 10px 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  margin-top: 96px;
+}
+
+.author {
+  font-size: 28px;
+  color: black;
+  margin: 0;
+}
+
+.button {
+  padding: 18px 35px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
